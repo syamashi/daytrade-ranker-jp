@@ -1,56 +1,55 @@
 {
-  "generated_at": "2026-11-28 02:46 JST",
+  "generated_at": "2026-12-01 05:43 JST",
   "trading_days": 57,
-  "samples": 3209,
+  "samples": 3207,
   "trials": 3000,
   "cost_bps": 10.0,
   "top_k": 3,
-  "threshold": 0.8461,
+  "threshold": 0.7811,
   "weights": {
     "relative_strength": 0.0,
     "momentum_15m": 0.0,
-    "relative_volume": 0.67203,
+    "relative_volume": 0.39629,
     "range_position": 0.0,
     "efficiency": 0.0,
-    "low_flip": 0.0,
-    "turnover": 0.13051,
-    "volatility_sweet": 0.0,
-    "negative_day": 0.19746,
+    "low_flip": 0.24795,
+    "turnover": 0.04445,
+    "volatility_sweet": 0.19057,
+    "negative_day": 0.09876,
     "recovery": 0.0,
-    "near_vwap": 0.0
+    "near_vwap": 0.02197
   },
   "train": {
-    "trades": 102,
-    "events": 56,
-    "avg_net_pct": 0.0512,
-    "win_rate_pct": 51.0,
-    "total_return_pct": 2.95,
-    "max_drawdown_pct": 4.14,
-    "annualized_sharpe": 1.81
+    "trades": 81,
+    "events": 51,
+    "avg_net_pct": 0.0891,
+    "win_rate_pct": 51.9,
+    "total_return_pct": 2.9,
+    "max_drawdown_pct": 1.96,
+    "annualized_sharpe": 2.84
   },
   "validation": {
     "trades": 30,
-    "events": 20,
-    "avg_net_pct": 0.2546,
-    "win_rate_pct": 53.3,
-    "total_return_pct": 2.81,
-    "max_drawdown_pct": 6.95,
-    "annualized_sharpe": 3.27
+    "events": 18,
+    "avg_net_pct": -0.0531,
+    "win_rate_pct": 46.7,
+    "total_return_pct": -2.46,
+    "max_drawdown_pct": 5.95,
+    "annualized_sharpe": -3.48
   },
   "test": {
-    "trades": 49,
-    "events": 23,
-    "avg_net_pct": -0.0566,
-    "win_rate_pct": 42.9,
-    "total_return_pct": -2.2,
-    "max_drawdown_pct": 5.19,
-    "annualized_sharpe": -4.25
+    "trades": 31,
+    "events": 18,
+    "avg_net_pct": -0.1619,
+    "win_rate_pct": 35.5,
+    "total_return_pct": -1.57,
+    "max_drawdown_pct": 2.69,
+    "annualized_sharpe": -4.13
   },
   "paper_ready": false,
   "errors": [],
   "split": {
     "train": [
-      "2026-09-02",
       "2026-09-03",
       "2026-09-04",
       "2026-09-07",
@@ -83,10 +82,10 @@
       "2026-10-20",
       "2026-10-21",
       "2026-10-22",
-      "2026-10-23"
+      "2026-10-23",
+      "2026-10-26"
     ],
     "validation": [
-      "2026-10-26",
       "2026-10-27",
       "2026-10-28",
       "2026-10-29",
@@ -96,10 +95,10 @@
       "2026-11-05",
       "2026-11-06",
       "2026-11-09",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-11-11"
     ],
     "test": [
-      "2026-11-11",
       "2026-11-12",
       "2026-11-13",
       "2026-11-16",
@@ -110,7 +109,8 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ]
   }
 }
