@@ -1,57 +1,55 @@
 {
-  "generated_at": "2026-12-01 05:43 JST",
+  "generated_at": "2026-12-02 14:18 JST",
   "trading_days": 57,
-  "samples": 3207,
+  "samples": 3176,
   "trials": 3000,
   "cost_bps": 10.0,
   "top_k": 3,
-  "threshold": 0.7811,
+  "threshold": 0.7659,
   "weights": {
     "relative_strength": 0.0,
     "momentum_15m": 0.0,
-    "relative_volume": 0.39629,
-    "range_position": 0.0,
-    "efficiency": 0.0,
-    "low_flip": 0.24795,
-    "turnover": 0.04445,
-    "volatility_sweet": 0.19057,
-    "negative_day": 0.09876,
-    "recovery": 0.0,
-    "near_vwap": 0.02197
+    "relative_volume": 0.24619,
+    "range_position": 0.03439,
+    "efficiency": 0.06408,
+    "low_flip": 0.0,
+    "turnover": 0.03943,
+    "volatility_sweet": 0.43866,
+    "negative_day": 0.05725,
+    "recovery": 0.06008,
+    "near_vwap": 0.05993
   },
   "train": {
     "trades": 81,
-    "events": 51,
-    "avg_net_pct": 0.0891,
-    "win_rate_pct": 51.9,
-    "total_return_pct": 2.9,
+    "events": 48,
+    "avg_net_pct": 0.0276,
+    "win_rate_pct": 50.6,
+    "total_return_pct": 0.67,
     "max_drawdown_pct": 1.96,
-    "annualized_sharpe": 2.84
+    "annualized_sharpe": 0.8
   },
   "validation": {
-    "trades": 30,
-    "events": 18,
-    "avg_net_pct": -0.0531,
-    "win_rate_pct": 46.7,
-    "total_return_pct": -2.46,
-    "max_drawdown_pct": 5.95,
-    "annualized_sharpe": -3.48
+    "trades": 26,
+    "events": 17,
+    "avg_net_pct": -0.4374,
+    "win_rate_pct": 30.8,
+    "total_return_pct": -6.35,
+    "max_drawdown_pct": 6.35,
+    "annualized_sharpe": -9.94
   },
   "test": {
-    "trades": 31,
-    "events": 18,
-    "avg_net_pct": -0.1619,
-    "win_rate_pct": 35.5,
-    "total_return_pct": -1.57,
-    "max_drawdown_pct": 2.69,
-    "annualized_sharpe": -4.13
+    "trades": 33,
+    "events": 19,
+    "avg_net_pct": -0.1136,
+    "win_rate_pct": 33.3,
+    "total_return_pct": -3.17,
+    "max_drawdown_pct": 3.87,
+    "annualized_sharpe": -6.82
   },
   "paper_ready": false,
   "errors": [],
   "split": {
     "train": [
-      "2026-09-03",
-      "2026-09-04",
       "2026-09-07",
       "2026-09-08",
       "2026-09-09",
@@ -83,11 +81,11 @@
       "2026-10-21",
       "2026-10-22",
       "2026-10-23",
-      "2026-10-26"
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-28"
     ],
     "validation": [
-      "2026-10-27",
-      "2026-10-28",
       "2026-10-29",
       "2026-10-30",
       "2026-11-02",
@@ -96,11 +94,11 @@
       "2026-11-06",
       "2026-11-09",
       "2026-11-10",
-      "2026-11-11"
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13"
     ],
     "test": [
-      "2026-11-12",
-      "2026-11-13",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -110,7 +108,9 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
     ]
   }
 }
