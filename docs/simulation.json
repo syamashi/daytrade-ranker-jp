@@ -1,56 +1,55 @@
 {
-  "generated_at": "2026-12-15 13:21 JST",
+  "generated_at": "2026-12-16 12:24 JST",
   "trading_days": 57,
-  "samples": 3201,
+  "samples": 3226,
   "trials": 3000,
   "cost_bps": 10.0,
   "top_k": 3,
-  "threshold": 0.7596,
+  "threshold": 0.6107,
   "weights": {
-    "relative_strength": 0.26508,
-    "momentum_15m": 0.0,
-    "relative_volume": 0.16964,
-    "range_position": 0.09171,
+    "relative_strength": 0.01483,
+    "momentum_15m": 0.01858,
+    "relative_volume": 0.38125,
+    "range_position": 0.0701,
     "efficiency": 0.0,
-    "low_flip": 0.06675,
+    "low_flip": 0.03108,
     "turnover": 0.0,
-    "volatility_sweet": 0.32037,
-    "negative_day": 0.00142,
-    "recovery": 0.0,
-    "near_vwap": 0.08502
+    "volatility_sweet": 0.22395,
+    "negative_day": 0.0,
+    "recovery": 0.26021,
+    "near_vwap": 0.0
   },
   "train": {
-    "trades": 83,
-    "events": 49,
-    "avg_net_pct": -0.0467,
-    "win_rate_pct": 39.8,
-    "total_return_pct": 5.41,
-    "max_drawdown_pct": 3.14,
-    "annualized_sharpe": 2.22
+    "trades": 203,
+    "events": 68,
+    "avg_net_pct": -0.043,
+    "win_rate_pct": 45.8,
+    "total_return_pct": -2.86,
+    "max_drawdown_pct": 7.13,
+    "annualized_sharpe": -1.63
   },
   "validation": {
-    "trades": 19,
-    "events": 13,
-    "avg_net_pct": 0.0112,
-    "win_rate_pct": 36.8,
-    "total_return_pct": -0.89,
-    "max_drawdown_pct": 1.52,
-    "annualized_sharpe": -5.32
+    "trades": 66,
+    "events": 22,
+    "avg_net_pct": -0.0764,
+    "win_rate_pct": 43.9,
+    "total_return_pct": -1.71,
+    "max_drawdown_pct": 4.09,
+    "annualized_sharpe": -3.22
   },
   "test": {
-    "trades": 28,
-    "events": 18,
-    "avg_net_pct": -0.153,
-    "win_rate_pct": 39.3,
-    "total_return_pct": -1.91,
-    "max_drawdown_pct": 3.73,
-    "annualized_sharpe": -5.56
+    "trades": 69,
+    "events": 23,
+    "avg_net_pct": -0.1752,
+    "win_rate_pct": 44.9,
+    "total_return_pct": -3.98,
+    "max_drawdown_pct": 4.99,
+    "annualized_sharpe": -9.01
   },
   "paper_ready": false,
   "errors": [],
   "split": {
     "train": [
-      "2026-09-18",
       "2026-09-24",
       "2026-09-25",
       "2026-09-28",
@@ -83,10 +82,10 @@
       "2026-11-06",
       "2026-11-09",
       "2026-11-10",
-      "2026-11-11"
+      "2026-11-11",
+      "2026-11-12"
     ],
     "validation": [
-      "2026-11-12",
       "2026-11-13",
       "2026-11-16",
       "2026-11-17",
@@ -96,10 +95,10 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "test": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -110,7 +109,8 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ]
   }
 }
