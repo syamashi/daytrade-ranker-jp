@@ -1,8 +1,8 @@
 {
   "announce": false,
-  "title": "取引なし 12/22 15:31",
+  "title": "取引なし 12/22 19:38",
   "body": "通知条件を満たしていません。\n\n- 学習・検証・未使用テストの合格条件を満たしていません\n- コスト控除後の検証期待値 -0.109% が通知閾値 0.10% 未満です\n- 東証の連続取引時間外です",
-  "generated_at": "2026-12-22 15:31 JST",
+  "generated_at": "2026-12-22 19:38 JST",
   "reasons": [
     "学習・検証・未使用テストの合格条件を満たしていません",
     "コスト控除後の検証期待値 -0.109% が通知閾値 0.10% 未満です",
@@ -11,14 +11,14 @@
   "candidate": {
     "code": "8001",
     "name": "伊藤忠商事",
-    "price": 2356.0,
+    "price": 2361.0,
     "shares": 100,
-    "amount_yen": 235600,
-    "model_score": 0.8016,
+    "amount_yen": 236100,
+    "model_score": 0.7663,
     "model_threshold": 0.5,
     "expected_net_pct": -0.1088,
-    "reference_stop_price": 2339.5,
-    "reference_stop_pct": 0.7,
+    "reference_stop_price": 2342.3,
+    "reference_stop_pct": 0.79,
     "time_window": "翌営業日09:00以降に再判定"
   },
   "policy": {
